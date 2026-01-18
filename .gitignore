@@ -1,0 +1,22 @@
+# Output files
+slides.pdf
+
+# Video files
+*.mp4
+*.avi
+*.mkv
+*.mov
+*.wmv
+*.flv
+*.webm
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg
+*.egg-info/
+
+# Temporary files
+*.tmp
+.DS_Store
